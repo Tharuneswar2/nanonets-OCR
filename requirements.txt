@@ -1,1 +1,21 @@
-torch transformers accelerate pillow sentencepiece safetensors
+# Core PyTorch for model execution
+torch>=2.1.0
+
+# Transformers library for loading the OCR model
+transformers>=4.35.0
+
+# Accelerate to handle device mapping automatically
+accelerate>=0.23.0
+
+# Image processing
+Pillow>=10.0.0
+
+# Tokenizers for model text processing
+sentencepiece>=0.1.99
+safetensors>=0.3.0
+
+# Optional: GPU-optimized attention (FlashAttention2)
+flash-attn>=2.8.3
+
+# Utilities (recommended)
+numpy>=1.24.0
