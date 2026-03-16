@@ -1,0 +1,1 @@
+torch transformers accelerate pillow sentencepiece safetensors
